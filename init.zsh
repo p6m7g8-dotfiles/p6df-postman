@@ -23,5 +23,5 @@ p6df::modules::postman::deps() {
 ######################################################################
 p6df::modules::postman::profile::mod() {
 
-  p6_return_words 'postman' '$POSTMAN_API_KEY'
+  p6_return_words 'postman' "$"
 }
