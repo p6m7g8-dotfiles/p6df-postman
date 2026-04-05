@@ -13,10 +13,10 @@ p6df::modules::postman::deps() {
 ######################################################################
 #<
 #
-# Function: words postman $POSTMAN_API_KEY = p6df::modules::postman::profile::mod()
+# Function: words postman = p6df::modules::postman::profile::mod()
 #
 #  Returns:
-#	words - postman $POSTMAN_API_KEY
+#	words - postman
 #
 #  Environment:	 POSTMAN_API_KEY
 #>

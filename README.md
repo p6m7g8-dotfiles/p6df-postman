@@ -36,7 +36,7 @@ TODO: Add a short summary of this module.
 ##### p6df-postman/init.zsh
 
 - `p6df::modules::postman::deps()`
-- `words postman $POSTMAN_API_KEY = p6df::modules::postman::profile::mod()`
+- `words postman = p6df::modules::postman::profile::mod()`
 
 ## Hierarchy
 
